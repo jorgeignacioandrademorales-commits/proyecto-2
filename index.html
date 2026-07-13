@@ -39,7 +39,7 @@
     }
     const respuesta = await consume(
      enviaJsonRecibeJson(
-      "api/json.php", datos))
+      "api/devuelve.php", datos))
     const json =
      await respuesta.json()
     alert(json)
